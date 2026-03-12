@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <link rel="stylesheet" href="style.css">
+  <title>Document</title>
+</head>
+
+<body>
+  <div id="caixaLogin">
+    <h1 id="titulo">AmorFácil</h1>
+    <h2 id="caixaTexto">Nome</h2>
+    <input id="nome">
+    <h2 id="caixaTexto">Senha</h2>
+    <input id="senha" type="password">
+    <button id="botaoEntrar" onclick="entrar()">Entrar</button>
+    <h5 onclick="telaRegistro()">Não tem conta ainda?</h5>
+  </div>
+
+  <div id="caixaRegistro">
+    <h1 id="titulo">AmorFácil</h1>
+    <h2 id="caixaTexto">Nome</h2>
+    <input id="nome">
+    <h2 id="caixaTexto">Senha</h2>
+    <input id="senha">
+    <h2 id="caixaTexto">Repita a senha</h2>
+    <input id="senha">
+    <h2 id="caixaTexto">Estado Civil</h2>
+    <input list="estado">
+    <datalist id="estado">
+      <option value="Casado">
+      <option value="Solteiro">
+      <option value="Viuvo">
+      <option value="Relacionamento aberto">
+      <option value="É complicado">
+    </datalist>
+    <button id="botaoRegistrar" onclick="entrar()">Criar conta</button>
+  </div>
+
+  <div id="paginaInicial">
+    <div class="cabeçote">
+      <p>Cabeçalho</p>
+    </div>
+    <div class="pesquisa">
+      <h1 class="branco">Foder nunca foi tão fácil!</h1>
+
+    </div>
+  </div>
+
+</body>
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<script src="script.js"></script>
+
+</html>

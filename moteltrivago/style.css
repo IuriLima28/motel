@@ -1,0 +1,70 @@
+#caixaLogin{
+  width: 300px;
+  padding: 20px;
+  margin: 230px auto;
+  background-color: #f7f7f7;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+#caixaRegistro{
+  width: 300px;
+  padding: 20px;
+  margin: 230px auto;
+  background-color: #f7f7f7;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  display: none
+}
+
+#paginaInicial{
+  display: none
+}
+
+#titulo{
+  text-align: center;
+}
+
+#botaoEntrar{
+  display: block;
+  margin: 0 auto;
+  margin-top: 30px;
+  height: 75px;
+  width: 150px;
+  border-width: 0px;
+  border-radius: 6px;
+  font-size: 20px
+}
+#botaoRegistrar{
+  display: block;
+  margin: 0 auto;
+  margin-top: 30px;
+  height: 75px;
+  width: 150px;
+  border-width: 0px;
+  border-radius: 6px;
+  font-size: 20px;
+}
+
+.cabeçote{
+  background-color: #b265c9;
+  width: 100%;
+  height: 85px;
+  justify-content: space-between;
+  align-items: center;
+  display: flex;
+}
+
+.pesquisa{
+  background-image: url('bart.jpg');
+  width: 100%;
+  height: 375px;
+  margin-top: -21px;
+  context
+}
+
+.branco{
+  color: white;
+  padding-top: 10%
+  
+}
